@@ -1,6 +1,6 @@
-# tagihin
+# Tagihin
 
-A new Flutter project.
+Aplikasi buat orang yang suka minta bayarin dulu ke salah satu orang.
 
 ## Getting Started
 
