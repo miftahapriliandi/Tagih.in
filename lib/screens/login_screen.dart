@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'register_screen.dart';
+import 'home_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   static const routeName = '/login';
@@ -261,9 +262,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                         _formKey.currentState?.validate() ?? false;
                                     if (ok) {
                                       // TODO: handle login
-                                      ScaffoldMessenger.of(context).showSnackBar(
-                                        const SnackBar(content: Text('Login clicked')),
-                                      );
+                                      Navigator.pushNamed(context, HomeScreen.routeName);
                                     }
                                   },
                                   child: Text(

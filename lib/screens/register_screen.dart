@@ -89,7 +89,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               top: titleTop,
               right: 20 * sx,
               child: Text(
-                'Bikin Akun dulu Yuk!',
+                'Bikin Akun dulu Kuy!',
                 textAlign: TextAlign.center,
                 style: poppins(
                   fs: 20,

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'register_screen.dart';
+import 'home_screen.dart';
 import 'login_screen.dart';
 
 class LandingScreen extends StatelessWidget {

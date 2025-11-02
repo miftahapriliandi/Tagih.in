@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'screens/landing_screen.dart';
 import 'screens/register_screen.dart';
 import 'screens/login_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -43,6 +44,7 @@ class TagihinApp extends StatelessWidget {
         LandingScreen.routeName: (_) => const LandingScreen(),
         RegisterScreen.routeName: (_) => const RegisterScreen(),
         LoginScreen.routeName: (_) => const LoginScreen(),
+        HomeScreen.routeName: (_) => const HomeScreen(),
       },
     );
   }
